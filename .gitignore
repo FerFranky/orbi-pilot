@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+projects.db
+build/
+dist/
+releases/
+*.spec
+certs/
+.claude/
+*.pfx
+*.cer
+*.exe
+*.db
