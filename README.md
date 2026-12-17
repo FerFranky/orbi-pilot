@@ -16,11 +16,8 @@ Aplicacion de escritorio para Windows que guarda tus proyectos locales y los lan
 - El comando puede ser de una o varias lineas para encadenar pasos.
 - Buscador en vivo por nombre, path o comando.
 - Modo claro/oscuro; la preferencia se guarda en SQLite.
-- Si no defines comando, usa este default:
-
-```text
-codex -a never -s danger-full-access
-```
+- Selector de terminal IA con las mas populares, en modo normal o acceso completo: Claude Code, Codex CLI, Gemini CLI, GitHub Copilot CLI, Aider, Qwen Code y Antigravity (o un comando personalizado). La terminal IA es opcional: con "Ninguna (solo terminal)" se abre solo PowerShell en la carpeta del proyecto.
+- Si un proyecto no define comando, usa la terminal IA predeterminada (Claude Code en modo normal hasta que elijas otra con la casilla "Usar esta terminal IA como predeterminada").
 
 ## Ejecutar desde el codigo
 
@@ -33,8 +30,8 @@ python app.py
 Uso:
 
 1. Agrega un proyecto con su ruta local escrita a mano o con el boton `Carpeta...`.
-2. Si quieres, define un comando especifico para ese proyecto. Puedes encadenar varios con varias lineas o usando `;`, `&&` o `|`.
-3. Si lo dejas vacio, se usara el comando default.
+2. Elige una terminal IA y su modo, o escribe un comando propio. Puedes encadenar varios con varias lineas o usando `;`, `&&` o `|`.
+3. Si lo dejas vacio, se usara la terminal IA predeterminada.
 4. Haz doble click o pulsa `Lanzar`.
 
 ## Datos
