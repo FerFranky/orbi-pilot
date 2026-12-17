@@ -10,7 +10,7 @@ from tkinter import filedialog, messagebox, ttk
 
 
 APP_NAME = "Orbi Pilot"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.1.0"
 AI_TERMINALS = {
     "Claude Code": ("claude", "claude --dangerously-skip-permissions"),
     "Codex CLI": ("codex", "codex -a never -s danger-full-access"),

@@ -27,6 +27,20 @@ Aplicacion de escritorio para Windows que guarda tus proyectos locales y los lan
 - Selector de terminal IA con las mas populares, en modo normal o acceso completo: Claude Code, Codex CLI, Gemini CLI, GitHub Copilot CLI, Aider, Qwen Code y Antigravity (o un comando personalizado). La terminal IA es opcional: con "Ninguna (solo terminal)" se abre solo PowerShell en la carpeta del proyecto.
 - Si un proyecto no define comando, usa la terminal IA predeterminada (Claude Code en modo normal hasta que elijas otra con la casilla "Usar esta terminal IA como predeterminada").
 
+## Descarga
+
+Descarga el instalador para Windows desde la [ultima release](https://github.com/FerFranky/orbi-pilot/releases/latest).
+
+**El instalador no esta firmado con un certificado comercial.** Esta firmado con un certificado de desarrollo autofirmado, asi que Windows SmartScreen puede mostrar "Windows protegio su PC" o "editor desconocido". Para continuar pulsa "Mas informacion" y luego "Ejecutar de todos modos". Si prefieres no confiar en un binario sin firma, puedes revisar el codigo fuente de este repositorio y compilarlo tu mismo (ver "Compilar el instalador").
+
+Para comprobar que el archivo descargado es el publicado, compara su huella SHA-256 (esta tambien en las notas de cada release):
+
+```powershell
+Get-FileHash .\Orbi-Pilot-1.1.0-Setup.exe -Algorithm SHA256
+```
+
+SHA-256 de la version 1.1.0: `cb32af869c634cc1174c1f73f6dd2a46cc5f71fd1b07dd31be5df42d2eb565c1`
+
 ## Ejecutar desde el codigo
 
 Requiere Python 3.10 o superior (Tkinter viene incluido en el instalador oficial de Python para Windows).

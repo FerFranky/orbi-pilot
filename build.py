@@ -6,7 +6,7 @@ import sys
 
 
 APP_NAME = "Orbi Pilot"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.1.0"
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
 BUILD = ROOT / "build"
