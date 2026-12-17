@@ -2,6 +2,14 @@
 
 Aplicacion de escritorio para Windows que guarda tus proyectos locales y los lanza con un doble click: abre una ventana de PowerShell en la carpeta del proyecto y ejecuta el comando que hayas configurado.
 
+![Orbi Pilot en modo oscuro](docs/screenshot-dark.png)
+
+<details><summary>Modo claro</summary>
+
+![Orbi Pilot en modo claro](docs/screenshot-light.png)
+
+</details>
+
 ## Tecnologias
 
 - Python 3 y Tkinter (interfaz)
